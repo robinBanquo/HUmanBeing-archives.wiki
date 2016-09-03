@@ -78,7 +78,7 @@ Ainsi sur les places, ce n’est pas la décision collective qui fait mouvement,
 
 ## Conséquences sur la création d’un outil numérique.
 
-	S’il est conçu comme un soutien à la démocratie, c'est-à-dire au débat d’idée et au vote, il sera un soutien à l’immobilisme du mouvement, et nous aurons créé une version numérisé ultra performante du « y’a qu’a faut qu’on ». Seule la désapprobation d’une initiative par la communauté se doit d’être prise en compte.
+S’il est conçu comme un soutien à la démocratie, c'est-à-dire au débat d’idée et au vote, il sera un soutien à l’immobilisme du mouvement, et nous aurons créé une version numérisé ultra performante du « y’a qu’a faut qu’on ». Seule la désapprobation d’une initiative par la communauté se doit d’être prise en compte.
 Si nous voulons créer un outil numérique permettant de soutenir efficacement le fonctionnement sur les places, il doit être conçu comme un soutien aux initiatives et projets avec une modération horizontale. Or, ce qui est facilitateur des projets et initiatives, c’est le soutien à la mise en relation des compétences et des projets, et le soutien à la mise en relation des besoins avec les ressources disponibles.
 Ainsi, un projet d’outil numérique qui permettrait d’accompagner au plus juste la dynamique des luttes actuelles dans ce qu’elles ont de plus fécond, de plus « en mouvement » se doit d’être dans l’acceptation de ce constat, et n’utiliser comme catégories que celles qui font le mouvement : l’individu et ses compétences, les projets, le partage, la modération horizontale des projets.
 Enfin, dans la mesure où toute lutte est un processus, un outil qui se proposerait d’en accompagner le mouvement se doit d’être lui aussi en mouvement, donc Open Source et implémentable pour en suivre les evolutions et les besoins.
@@ -86,7 +86,7 @@ C’est l’objectif que se donne le projet HUmanBeing
 
 ## Critique des solutions existantes :
 
-	Ces éléments de réflexions nous permettent de pointer les écueils des solutions existantes. 
+Ces éléments de réflexions nous permettent de pointer les écueils des solutions existantes. 
 •	L’une triviale, c’est que Facebook est inadapté au développement du mouvement. Ce réseau social est un outil qui ne connait pas la catégorie projet, et qui est un faiseur de communautés fondées sur des partages d’idéaux et de représentations et non sur le partage de projet commun. Mais nous savons que tant que notre mouvement ne peut dépasser le partage d’idéaux politiques, il ne peut être lui-même politique que dans une sphère compétemment idéelle, et que du coup, il délègue le projet politique à d’autres.
 
 •	L’autre, c’est que chercher la solution dans un outil de démocratie est une erreur : nous ne sommes pas un mouvement pyramidal comme l’étaient les révolutions ouvrières avec à leur tête le parti par exemple. Nous ne voulons plus des pyramides qu’elles aient une tête « absolument démocratique » (avec la cervelle liquide ou pas, Cf. démocratie liquide) car nous fonctionnons de manière horizontale, nous sommes individuellement initiateurs des dynamiques dans lesquelles nous nous mouvons. 
@@ -229,7 +229,7 @@ Exemple :
 
 ## II.4 Fonctionnalité de modération horizontale 
 
-		### II.4.a Idée générale
+### II.4.a Idée générale
 
 L’idée est de pouvoir reproduire à grande échelle les principes de démocratie horizontale de NuitDebout, à travers une modération horizontale des contenus de la plate forme. Cette modération prendra trois formes : 
 •	1 - Procédure visant à imposer à un projet la prise en compte de telle ou telle problématique.
