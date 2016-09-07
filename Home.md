@@ -110,6 +110,8 @@ _Utilisateur 1 : il a pour projet de réaliser une télé Debout. Il a besoin de
 _Utilisateur 2 : il a rempli son profil en expliquant qu’il est caméraman et qu’il possède une caméra. Il voit s’afficher  sur son Smartphone une notification qui lui propose de participer au projet de l’utilisateur 1 et lui donne accès à la fiche détaillant le projet en question. Il peut ainsi choisir de prendre part au projet. S’il est ok, il est mis en contact avec l’équipe (dont chaque membre reçoit une notification) qui a rejoint le projet, apparait sur la fiche détaillée, et devient ainsi acteur du projet. _
 _I. 2 Proposition d’interface à l’ouverture de la plate-forme :_
  
+### Ce que le projet ne sera pas :
+HUmanBeing n'a pas l'ambition d'etre un réseau social au sens traditionnel du terme. il n'a pas vocation a etre un espace de partage de contenu affinitaire ( photo de vacances, billet d'humeur). il est possible que les espaces de discussions internes a chaques projets, ou les messages entre utilisateur nécessitent le partage d'images, de document, de vidéos, mais ce n'est en aucun cas la finalité de hub, et devra donc etre considéré comme secondaire dans les choix techniques.
 
 ## I. 3 Cahier des charges « éthique » :
 
