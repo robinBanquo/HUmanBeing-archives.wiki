@@ -16,6 +16,8 @@ HUmanBeing n’a pas l’ambition d’être un réseau social au sens traditionn
 
 ## I. 2 Propositions d’interface à l’ouverture de la plate-forme :
 
+![](http://img4.hostingpics.net/pics/929143Diapositive1.gif)
+
 ## I. 3 Cahiers des charges « éthique » :
 
 * Le logiciel sera gratuit et ne pourront se réaliser par son intermédiaire que des actes gratuits : partage, coopération de tous pour le bien-être de chacun des utilisateurs. Cela n’empêche pas, comme à Nuit-debout d’ailleurs, qu’une somme d’argent puisse faire partie des ressources à réunir pour réaliser un projet ; c’est seulement l’échange qui est banni du logiciel (l’achat/vente comme le troc).
