@@ -1,34 +1,36 @@
-# # # II.1 – Les profils utilisateurs 
-## ## ## II.1.a Description générale
+# II.1 – Les profils utilisateurs 
+## II.1.a Description générale
 
 Les profils utilisateurs pourront être des profils d’individus listant leurs compétences, leur envie de bosser sur tel ou tel sujet en particulier. Les utilisateurs pourront aussi se relier en groupes ou équipe, pour proposer par exemple les services d’une équipe de restauration ambulante, avec matériels et compétences associées qui sont prêts à offrir un service « clef en main ».
 Les profils utilisateurs pourront être utilisés comme organiseurs personnels, intégrant l’agenda personnel à celui des projets menés (en inscrivant automatiquement sur l’agenda de l’utilisateur le planning projet, il avertirait l’utilisateur lorsque il s’engage sur 2 projets ayant lieu en même temps.)
 Les profils utilisateurs pourront peut-être aussi offrir des services de réseaux sociaux (réseau d’amis, partage de vidéo de chatons cascadeurs…) même si ce n’est pas la finalité première de l’outil, qui est de réunir l’ensemble de ses utilisateurs non pas sur des communautés idéologiques partagées, mais sur des projets réalisés en communs.
 
-## ## ## II. 1.b Fonctionnalités à mettre en place dans le programme de base
+## II. 1.b Fonctionnalités à mettre en place dans le programme de base
 
-******Système de création de compte perso via une adresse e-mail avec création de profil comprenant :******
-* * * pseudo
-* * * image perso de pseudo
-* * * une situation géographique (par ville)
-* * * un texte de présentation personnelle.
-* * * une liste de compétences (à cocher parmi des compétences proposées)
-* * * accès à un outil permettant de proposer une nouvelle compétence à ajouter à la commission en charge de l’administration du logiciel (commission intégrée au fonctionnement de du logiciel comme n’importe quel projet et soumise a la modération horizontale comme les autres).
-* * * une liste d’envie de rejoindre des projets de telle ou telle catégorie (à cocher parmi les différentes catégories de projet, Cf. II. 2.b).
-******Système de communication entre les utilisateurs******
-* * * un système de messagerie inter-compte utilisateurs
-* * * un système de recherche d’utilisateur suivant des critères de compétences, de géographie, d’envie de rejoindre des projets de telle ou telle catégorie.
-******Système de protection des données :******
-* * * rendre impossible le lien entre le pseudo et l’adresse mail.
+**Système de création de compte perso via une adresse e-mail avec création de profil comprenant :**
+*  pseudo
+*  image perso de pseudo
+*  une situation géographique (par ville)
+*  un texte de présentation personnelle.
+*  une liste de compétences (à cocher parmi des compétences proposées)
+*  accès à un outil permettant de proposer une nouvelle compétence à ajouter à la commission en charge de l’administration du logiciel (commission intégrée au fonctionnement de du logiciel comme n’importe quel projet et soumise a la modération horizontale comme les autres).
+*  une liste d’envie de rejoindre des projets de telle ou telle catégorie (à cocher parmi les différentes catégories de projet, Cf. II. 2.b).
 
-## ## ## II.1.c Fonctionnalités pouvant être implémentés par la suite
+**Système de communication entre les utilisateurs**
+*  un système de messagerie inter-compte utilisateurs
+*  un système de recherche d’utilisateur suivant des critères de compétences, de géographie, d’envie de rejoindre des projets de telle ou telle catégorie.
+
+**Système de protection des données :**
+*  rendre impossible le lien entre le pseudo et l’adresse mail.
+
+##  II.1.c Fonctionnalités pouvant être implémentés par la suite
 
 Système d’organiseur personnel avec Agenda en ligne, rempli automatiquement en s’inscrivant sur des projets
-## ## ## II.1.d Visuel de ce que pourrait-être l’interface utilisateur
+##  II.1.d Visuel de ce que pourrait-être l’interface utilisateur
 
 
 
-## ## ## II.1. e User-Stories liées au Profil Utilisateur
+## II.1. e User-Stories liées au Profil Utilisateur
 
 référence-----------User-Stories
 1-a-----------l’utilisateur se connecte et crée un profil comprenant pseudo, image perso, texte de présentation.
