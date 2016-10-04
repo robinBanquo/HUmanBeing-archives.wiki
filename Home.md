@@ -21,3 +21,4 @@ HUmanBeing proposera donc une plate-forme boostant cette mise en lien, avec un f
 
 Avec l’amélioration du logiciel, des projets de plus en plus conséquents pourront être intégrés à la communauté… Ce système-D version 4G permettra la réappropriation de nos vies et de nos libertés sans passer par la case « aliénation salariale » et cette alternative au système capitaliste pourra finalement s’y substituer et conduire à son abolition.
 
+![](http://www.hostingpics.net/viewer.php?id=753060Diapositive3.gif)
