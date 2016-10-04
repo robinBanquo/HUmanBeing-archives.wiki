@@ -27,7 +27,8 @@ Les profils utilisateurs pourront peut-être aussi offrir des services de résea
 
 Système d’organiseur personnel avec Agenda en ligne, rempli automatiquement en s’inscrivant sur des projets
 ##  II.1.d Visuel de ce que pourrait-être l’interface utilisateur
-![](http://www.hostingpics.net/viewer.php?id=753060Diapositive3.gif][img]http://img4.hostingpics.net/pics/753060Diapositive3.gif)
+
+![](http://img4.hostingpics.net/pics/753060Diapositive3.gif)
 
 ## II.1. e User-Stories liées au Profil Utilisateur
 
