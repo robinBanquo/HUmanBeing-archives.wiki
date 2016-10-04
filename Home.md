@@ -13,6 +13,8 @@ HUmanBeing proposera donc une plate-forme boostant cette mise en lien, avec un f
 * De l’open source pour que le logiciel puisse évoluer au gré des besoins de tous.
 * Un système permettant à tous les utilisateurs d’être acteurs de la modération.
 
+![](http://img4.hostingpics.net/pics/753060Diapositive3.gif)
+
 **À son lancement, il sera un outil fédérateur à l’échelle locale :**
 * les laissés pour compte y trouveront un moyen de débrouille et de solidarité 
 * les acteurs des mouvements sociaux y trouveront un moyen d’organisation de la lutte 
