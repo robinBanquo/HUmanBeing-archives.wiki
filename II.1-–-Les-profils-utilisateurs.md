@@ -27,12 +27,12 @@ Les profils utilisateurs pourront peut-être aussi offrir des services de résea
 
 Système d’organiseur personnel avec Agenda en ligne, rempli automatiquement en s’inscrivant sur des projets
 ##  II.1.d Visuel de ce que pourrait-être l’interface utilisateur
-
-
+![]([url=http://www.hostingpics.net/viewer.php?id=753060Diapositive3.gif][img]http://img4.hostingpics.net/pics/753060Diapositive3.gif[/img][/url])
 
 ## II.1. e User-Stories liées au Profil Utilisateur
 
 référence-----------User-Stories
+
 1-a-----------l’utilisateur se connecte et crée un profil comprenant pseudo, image perso, texte de présentation.
 
 1-b-----------l’utilisateur peut modifier sa situation géographique en retrouvant la ville où il habite.
