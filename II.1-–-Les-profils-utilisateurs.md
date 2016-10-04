@@ -34,12 +34,21 @@ Système d’organiseur personnel avec Agenda en ligne, rempli automatiquement e
 
 référence-----------User-Stories
 1-a-----------l’utilisateur se connecte et crée un profil comprenant pseudo, image perso, texte de présentation.
+
 1-b-----------l’utilisateur peut modifier sa situation géographique en retrouvant la ville où il habite.
+
 1-c-----------l’utilisateur peut accéder à ces données (1-a et 1-b) et les modifier
+
 1-d-----------l’utilisateur enregistre ses compétences à partir d’une arborescence de compétences pré-enregistrées
+
 1-e-----------l’utilisateur enregistre ses envies à partir d’une liste de type de projet
+
 1-f-----------l’utilisateur envoie un message a un autre utilisateur
+
 1-g-----------l’utilisateur recherche un autre utilisateur par pseudo, compétence, situation géographique, envies
+
 1-h-----------l’utilisateur peut visualiser sur sa page d’accueil les taches qu’il a faire pour ses différents projets et son agenda semaine a venir rempli par les différents projets auquel il participe
+
 1-g-----------l’utilisateur peut indiquer à l’équipe de maintenance du site qu’une compétence listée est manquante.
+
 1-i-----------l’utilisateur peut rechercher les compétences qu’il souhaite sélectionner avec un moteur de recherche (en plus de l’arborescence)
