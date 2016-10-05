@@ -32,9 +32,15 @@ _> Un projet de boulangerie pourra visualiser rapidement les besoins en pain de 
 Reference----------User-Stories
 
 3-a----------l’utilisateur peut sélectionner les différentes ressources qu’il est prêt à donner ou prêter.
+
 3-b----------l’utilisateur peut sélectionner les différentes ressources que le projet dont il est membre est prêt adonner ou prêter.
+
 3-c----------l’utilisateur peut sélectionner les différentes ressources qu’il recherche.
+
 3-d----------l’utilisateur peut sélectionner les différentes ressources que le projet dont il est membre recherche
+
 3-e----------l’utilisateur (ou le projet) est informé lorsque une ressource qu’il recherche est disponible et peut contacter le donneur ou préteur
+
 3-f----------l’utilisateur peut indiquer à l’équipe de maintenance du site qu’une catégorie de ressource est manquante dans la liste où il est censé les choisir.
+
 3-g----------l’utilisateur peut visualiser les offres et demandes en ressources de la communauté en les recoupant avec la situation géographique.
