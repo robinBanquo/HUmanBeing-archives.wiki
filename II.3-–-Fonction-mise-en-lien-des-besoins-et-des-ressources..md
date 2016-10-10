@@ -2,7 +2,7 @@
 
 ## II.3.a Description générale
 
-ATTENTION, cette fonctionnalité n’est pas un système d’échange ou de troc, mais un système basé sur le partage et le don au sein de la communauté. Cette fonctionnalité aura pour vocation de coordonner le partage qui existe déjà à Nuit-debout à une plus large échelle.
+ATTENTION, cette fonctionnalité n’est pas un système d’échange ou de troc, mais un système basé sur le partage et le don au sein de la communauté. Cette fonctionnalité aura pour vocation de coordonner le partage  au sein de la communauté d'utilisateur à grande échelle.
 
 Chaque utilisateur, groupe d’utilisateurs ou projet pourra inscrire ses besoins (matériaux, outils, etc.) et faire figurer ce qu’il souhaite mettre à disposition d’autres membres de la communauté sous forme de don ou de prêt.
 Le don et le partage ne seront pas automatisés, il restera soumis au bon vouloir de chacun, le logiciel se chargera de mettre en relation les donneurs de ressources et les personnes arrivant avec un besoin de ressources.
